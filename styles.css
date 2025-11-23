@@ -1,0 +1,18 @@
+
+#main-container {
+    padding: 1;
+}
+
+#ics_file, #source_week_start, #dest_week_start {
+    width: 100%;
+    margin-bottom: 1;
+}
+
+#copy_button {
+    width: 100%;
+}
+
+#output_label {
+    margin-top: 1;
+    height: auto;
+}
